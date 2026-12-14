@@ -14,3 +14,35 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![AzkiVIP Banner](banner.png)
+
+# Hi, I'm AzkiVIP! 👋
+
+I'm a designer and developer interested in building things with code and creativity.
+
+I work on websites, tools, software, and other creative projects. I also enjoy learning new technologies and experimenting with different ideas.
+
+## Interests
+
+- Software and application development
+- Web development
+- UI/UX and graphic design
+- 3D design and animation
+- Minecraft and modding
+
+## Tools & Technologies
+
+**Programming:** Rust, Java, Python, JavaScript
+
+**Web:** HTML, CSS
+
+**Design:** Blender, Krita, Kdenlive
+
+**Development:** Git, GitHub, VS Code
+
+---
+
+<p align="center">
+  Thanks for stopping by!
+</p>
