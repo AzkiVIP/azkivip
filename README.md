@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![AzkiVIP Banner](banner.png)
+<img src="./banner.png?v=1" width="100%" />
 
 # Hi, I'm AzkiVIP! 👋
 
